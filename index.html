@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2, h3, p {
+            text-align: center;
+            color: #333;
+        }
+
+        /* Form Layout */
+        .form-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .book {
+            background-color: #0878df;
+            color: white;
+        }
+
+        .reset {
+            background-color: lightgray;
+            color: black;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 650px) {
+            .container {
+                width: auto;
+            }
+
+            .form-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>STAYCOVE | HOTEL BOOKING FORM</h2>
+
+        <p>Plan your stay. Complete the reservation form.</p>
+
+        <h3>Reserve Your Room</h3>
+
+        <form>
+
+            <div class="form-box">
+
+                <div>
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+
+                <div>
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div>
+                    <label>Check-in Date</label>
+                    <input type="date">
+                </div>
+
+                <div>
+                    <label>Room Type</label>
+                    <select>
+                        <option>Select Room</option>
+                        <option>Single Room</option>
+                        <option>Double Room</option>
+                        <option>Deluxe Room</option>
+                        <option>Suite Room</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Number of Guests</label>
+                    <input type="number" placeholder="Enter guests">
+                </div>
+
+                <div>
+                    <label>Special Request</label>
+                    <textarea rows="2"></textarea>
+                </div>
+
+                <div>
+                    <button type="submit" class="book">
+                        BOOK ROOM
+                    </button>
+                </div>
+
+                <div>
+                    <button type="reset" class="reset">
+                        RESET
+                    </button>
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+<p>NAME-MAHAK</p>
+  <P> ADD.NO-2026B15310441</P>
+   <P>CLASS-BTECH CSE AIML-4</p>
+</body>
+</html>
+
